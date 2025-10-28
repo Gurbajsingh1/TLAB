@@ -12,6 +12,7 @@ const CourseController = require("./controllers/course-controller.js");
 const { isLogin } = require('./middlewares/auth-middleware.js');
 const { isAdmin } = require('./middlewares/admin-middleware.js');
 const { isSuperAdmin } = require('./middlewares/superAdmin-middleware.js');
+const WinnerController = require('./controllers/winner-controller.js');
 
 // authentication routes
 router.post('/register', upload.single('profilePicture'), AuthController.registerStudent);
@@ -77,5 +78,11 @@ router.get('/all-users-count', isLogin, isAdmin, AuthController.countAllUsers);
 router.get('/all-events-count', isLogin, isAdmin, GameController.totalEvents);
 
 router.put('/promote-to-admin', isLogin, isSuperAdmin, AuthController.promotion);
+
+
+ // Winners routes
+router.post("/add-winner", upload.single("image"), WinnerController.addWinner);
+router.get("/winners", WinnerController.getAllWinners);
+
 
 module.exports = router;

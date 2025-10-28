@@ -79,6 +79,13 @@ const Home = () => {
                 >
                   Courses
                 </Link>
+
+                 <Link
+                  to="/winners"
+                  className={styles.secondaryButton}
+                >
+                  Winners
+                </Link>
               </div>
             </div>
           </div>

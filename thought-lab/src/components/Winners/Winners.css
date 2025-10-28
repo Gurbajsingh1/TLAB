@@ -1,0 +1,60 @@
+ .winners-container {
+  padding: 40px 20px;
+  background: linear-gradient(to bottom right, #f5f7fa, #e4ecf7);
+  min-height: 100vh;
+}
+
+.winners-header {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #1e3a8a;
+}
+
+.winners-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.winner-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.winner-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+.winner-image {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+  border: 3px solid #2563eb;
+}
+
+.winner-name {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+.winner-category {
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+
+.no-winners {
+  text-align: center;
+  font-size: 1rem;
+  color: #9ca3af;
+  margin-top: 50px;
+}

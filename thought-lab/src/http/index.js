@@ -123,4 +123,25 @@ export const saveMeditationSession = (userId, sessionData)=> api.post(`/meditati
 export const getMeditationHistory = () => api.get('/meditation-history');
 export const getStudentProfile = (id) => api.get(`/user/${id}`);
 
+// ====================== 🏆 Winner APIs ======================
+
+// Get all winners
+export const getAllWinners = () => api.get('/winners');
+
+// Add a new winner
+export const addWinner = (data) => 
+  api.post('/winners', data, {
+    headers: { 'Content-Type': 'multipart/form-data' },
+  });
+
+// // Delete a winner (optional, for admin)
+// export const deleteWinner = (id) => api.delete(`/winners/${id}`);
+
+// // Update winner details (optional)
+// export const updateWinner = (id, data) => 
+//   api.put(`/winners/${id}`, data, {
+//     headers: { 'Content-Type': 'multipart/form-data' },
+//   });
+
+
 export default api;
